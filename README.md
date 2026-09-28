@@ -14,7 +14,7 @@
 
 ###
 
-<p align="left">Hi ! I'm Nana, a devoted student who's willing to explore the creative world of coding ! <br>Due to a passion for technology and digital, I decided to start my journey in programing and recently graduated in web development from OpenClassrooms 🥳</p>
+<p align="left">Hi ! I'm Nana, a devoted student at 42 Lyon who's willing to explore the creative world of coding ! <br>Due to a passion for technology and digital, I decided to start my journey in programing and recently graduated in web development from OpenClassrooms 🥳</p>
 
 ###
 
@@ -45,7 +45,7 @@
 
 ###
 
-<ul align="left"><li>My goal is to keep learning new ways to create, design and code innovative projects</li><li>I also have a great interest in video games, graphic design and audiovisuals👾</li><li>I participated to school 42's "piscine" once and really liked the system so I intend to try again !</li></ul>
+<ul align="left"><li>My goal is to keep learning new ways to create, design and code innovative projects</li><li>I also have a great interest in video games, graphic design and audiovisuals👾</li><li>I happily succeeded the piscine and am now a proudly student at 42 Lyon !</li></ul>
 
 ###
 
