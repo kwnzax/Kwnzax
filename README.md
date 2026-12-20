@@ -4,7 +4,7 @@
 
 ###
 
-<h1 align="center">Welcome to Nana's profile 🌿</h1>
+<h1 align="center">Welcome to my profile 🌿</h1>
 
 ###
 
@@ -14,7 +14,7 @@
 
 ###
 
-<p align="left">Hi ! I'm Nana, a devoted student at 42 Lyon who's willing to explore the creative world of coding ! <br>Due to a passion for technology and digital, I decided to start my journey in programing and recently graduated in web development from OpenClassrooms 🥳</p>
+<p align="left">Hi there ! I'm a devoted student at 42 Lyon who's willing to explore the creative world of coding ! <br>Due to a passion for technology and digital, I decided to start my journey in programing and recently graduated in web development from OpenClassrooms 🥳</p>
 
 ###
 
